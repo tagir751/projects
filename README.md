@@ -21,4 +21,8 @@
 
 ## Статическая публикация
 
-Каталог `public/` подготовлен как document root без сборки: `public/index.html` обслуживается как `/`. В Vercel владельцу нужно один раз выбрать **Framework Preset: Other**, **Output Directory: `public`** и оставить **Build Command / Install Command пустыми (без сборки и установки)**. Deployment в этой итерации не выполнялся; статус READY не подтверждён.
+Каталог `public/` настроен как статический корень: `public/index.html` обслуживается по адресу корня сайта (`/`), сборка и установка зависимостей не требуются.
+
+**Статус Vercel: deployment completed.** GitHub получил от Vercel статус `success` для merge-коммита `8ccb5cc` в `main` 22.12.2026 в 15:44 (МСК). [Открыть карточку деплоя в Vercel](https://vercel.com/tagirs-projects-9d44a04f/projects/9AVdvghSV3PeRpAALUX1HXn4CVhk).
+
+GitHub status подтверждает успешное завершение деплоя, но не возвращает публичный домен сайта. Точный URL/alias следует брать из раздела Domains проекта Vercel; адрес не подставляется в README предположительно.
