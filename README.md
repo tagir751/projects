@@ -43,4 +43,6 @@
 
 Каталог `public/` настроен как статический корень: `public/index.html` обслуживается по адресу корня сайта (`/`), сборка и установка зависимостей не требуются.
 
-Публичный URL и статус текущей ревизии будут добавлены после merge и проверки Vercel deployment details. Статус `success` сам по себе не считается доказательством публичного адреса. Работающую конфигурацию Vercel менять не требуется.
+**Публичный URL:** **[https://projectsttt.vercel.app/](https://projectsttt.vercel.app/)**. После merge PR #3 адрес открыт напрямую: загружаются заголовок и текст новой версии рассказа.
+
+**Статус Vercel:** production deployment для merge-коммита `a869b89` завершён со статусом `success`; [карточка deployment](https://vercel.com/tagirs-projects-9d44a04f/projects/5z3gmKrrjUAp2GaSezqavs6t3A9i) может требовать вход. Статус получен через GitHub commit status, а публичный URL дополнительно проверен прямым открытием. Настройки Vercel не менялись.
